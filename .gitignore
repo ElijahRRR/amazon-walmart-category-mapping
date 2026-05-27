@@ -1,0 +1,24 @@
+# 大文件（超出或接近 GitHub 单文件限制）
+data/pt_templates_full.json
+data/pt_templates_all_fields.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# 临时 / 日志
+*.log
+*.tmp
+.cache/
